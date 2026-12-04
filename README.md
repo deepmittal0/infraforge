@@ -1,5 +1,7 @@
 # InfraForge
 
+![Where did capacity drift? Compare the desired replica count with the running count for each service. service: web   ·   missing replicas: 1](assets/project-illustration.jpg)
+
 **Portfolio project #15**  
 **Target roles:** Cloud & DevOps  
 **Suggested stack:** Terraform, AWS
