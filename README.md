@@ -1,13 +1,19 @@
-# InfraForge
+# InfraForge — Infrastructure Drift Lab
 
-![Where did capacity drift? Compare the desired replica count with the running count for each service. service: web   ·   missing replicas: 1](assets/project-illustration.jpg)
+![Project illustration](assets/project-illustration.jpg)
 
-**Portfolio project #15**  
-**Target roles:** Cloud & DevOps  
-**Suggested stack:** Terraform, AWS
+## Problem and solution
+Compares desired and observed replica configurations and reports service-level drift.
 
-## Status
-Starter scaffold. Define requirements, implement the core workflow, add tests, document setup and limitations, and include only results you have actually measured.
+## Quick start
+Python 3.11+; standard library only.
 
-## Data and security
-Use synthetic or authorized data only. Keep API keys in environment variables and do not commit credentials or personal/confidential data.
+```bash
+python drift.py
+python -m unittest discover -s tests
+```
+
+## Limitations
+No Terraform provisioning or AWS deployment is performed by this baseline.
+
+All bundled examples are synthetic.
